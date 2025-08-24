@@ -1,0 +1,134 @@
+{
+  "hero": {
+    "greeting": "Hi, I'm",
+    "role": "Software Engineering Student",
+    "viewProjects": "View Projects",
+    "about": {
+      "specializedDeveloper": "Specialized Developer",
+      "scalableApps": "scalable web applications",
+      "realValue": "that generate real value for businesses and users.",
+      "workWithTech": "I work with technologies like",
+      "andIn": "and",
+      "frontend": "on the frontend, and",
+      "backend": "on the backend to create complete and scalable solutions."
+    }
+  },
+  "tech": {
+    "title": "Technologies",
+    "description": "The tools and technologies I use to create exceptional digital experiences"
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "A selection of projects I have developed, showcasing different technologies and development approaches",
+    "smartwaste": {
+      "title": "SmartWaste",
+      "description": "An application for solid waste management, educational section and locations of the nearest recycling points."
+    },
+    "mindhelper": {
+      "title": "MindHelper",
+      "description": "Task management application with real-time collaboration features and push notifications."
+    },
+    "gebraui": {
+      "title": "GebraUI",
+      "description": "Web user interface for using a graphical function calculator."
+    },
+    "schoolhub": {
+      "title": "SchoolHub",
+      "description": "Web application for the management of an Educational Institution."
+    },
+    "musicvault": {
+      "title": "MusicVault",
+      "description": "Web application for managing and playing a personal music library."
+    }
+  },
+  "contact": {
+    "title": "Let's Talk",
+    "description": "Have a project in mind? I'd love to hear about it and help you bring it to life",
+    "contactMethods": "Contact Methods",
+    "whatsapp": {
+      "tooltip": "Contact me on WhatsApp"
+    },
+    "email": {
+      "tooltip": "Send me an email"
+    },
+    "linkedin": {
+      "tooltip": "Connect with me on LinkedIn"
+    },
+    "facebook": {
+      "tooltip": "Follow me on Facebook"
+    },
+    "cta": {
+      "title": "Ready to start your project?",
+      "description": "I'm available for freelance projects and collaboration opportunities. Don't hesitate to contact me to discuss your ideas.",
+      "status": "Available now"
+    },
+    "form": {
+      "title": "Send me a message",
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your@email.com",
+      "subjectPlaceholder": "What would you like to talk about?",
+      "messagePlaceholder": "Tell me about your project...",
+      "sendButton": "Send message",
+      "sending": "Sending...",
+      "successMessage": "Message sent successfully!",
+      "errorMessage": "There was an error sending the message. Please try again.",
+      "validation": {
+        "nameRequired": "Name is required",
+        "nameMinLength": "Name must be at least 2 characters",
+        "nameMaxLength": "Name cannot exceed 50 characters",
+        "nameInvalid": "Name can only contain letters and spaces",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email",
+        "emailTooLong": "Email is too long",
+        "subjectRequired": "Subject is required",
+        "subjectMinLength": "Subject must be at least 3 characters",
+        "subjectMaxLength": "Subject cannot exceed 100 characters",
+        "messageRequired": "Message is required",
+        "messageMinLength": "Message must be at least 10 characters",
+        "messageMaxLength": "Message cannot exceed 1000 characters"
+      }
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "technologies": "Technologies",
+    "projects": "Projects",
+    "contact": "Contact",
+    "language": "Language",
+    "changeTheme": "Change theme"
+  },
+  "tech_tooltips": {
+    "react": {
+      "title": "React",
+      "description": "JavaScript library for building interactive and dynamic user interfaces."
+    },
+    "nextjs": {
+      "title": "Next.js",
+      "description": "React framework for server-side rendering and automatic optimizations."
+    },
+    "vue": {
+      "title": "Vue",
+      "description": "Progressive JavaScript framework for modern user interfaces."
+    },
+    "django": {
+      "title": "Django",
+      "description": "Python web framework for rapid development and clean design."
+    },
+    "flask": {
+      "title": "Flask",
+      "description": "Minimalist Python framework with maximum flexibility."
+    },
+    "drf": {
+      "title": "Django REST Framework",
+      "description": "Tools for building robust web APIs in Django."
+    },
+    "nodejs": {
+      "title": "Node.js",
+      "description": "Server-side JavaScript environment for scalable applications."
+    }
+  }
+}
